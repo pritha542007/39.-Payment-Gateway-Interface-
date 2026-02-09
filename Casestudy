@@ -1,0 +1,7 @@
+interface Pay { void pay(); }
+class UPI implements Pay {
+    public void pay(){ System.out.println("Paid via UPI"); }
+    public static void main(String[] a){
+        new UPI().pay();
+    }
+}
